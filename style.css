@@ -1,7 +1,7 @@
 
 /* =========================================
    AKSARABARRA LABS
-   Main Stylesheet
+   Main Stylesheet - Visual Assets Update
 ========================================= */
 
 :root {
@@ -51,6 +51,10 @@ button {
   cursor: pointer;
 }
 
+img {
+  max-width: 100%;
+}
+
 .container {
   width: min(1160px, 90%);
   margin: 0 auto;
@@ -93,6 +97,17 @@ button {
   align-items: center;
   gap: 12px;
   flex-shrink: 0;
+}
+
+/* LOGO IMAGE */
+
+.brand-logo {
+  display: block;
+  width: auto;
+  height: 48px;
+  max-width: 220px;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .brand-mark {
@@ -279,11 +294,42 @@ button {
 /* HERO VISUAL */
 
 .hero-visual {
+  min-width: 0;
   min-height: 390px;
   position: relative;
   display: grid;
   place-items: center;
 }
+
+/* HERO PROMOTIONAL IMAGE */
+
+.hero-image {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 510px;
+  padding: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(196, 204, 216, 0.28);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 25px 65px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(8px);
+}
+
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 430px;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* LEGACY HERO DECORATION */
 
 .hero-orbit {
   position: absolute;
@@ -291,6 +337,7 @@ button {
   height: 310px;
   border: 1px solid rgba(193, 207, 226, 0.2);
   border-radius: 50%;
+  pointer-events: none;
 }
 
 .orbit-two {
@@ -530,6 +577,7 @@ button {
 }
 
 .portfolio-card {
+  min-width: 0;
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 14px;
@@ -542,65 +590,80 @@ button {
   box-shadow: var(--shadow);
 }
 
+/* PORTFOLIO IMAGE CONTAINER */
+
 .portfolio-art {
-  min-height: 190px;
+  width: 100%;
+  height: 230px;
+  min-height: 230px;
   position: relative;
-  display: grid;
-  place-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   overflow: hidden;
-  background: linear-gradient(135deg, #0b1730, #29466d);
+  padding: 12px;
+  background: #edf1f6;
 }
+
+/* ACTUAL PORTFOLIO SCREENSHOTS */
+
+.portfolio-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 6px;
+}
+
+/* REMOVE OLD DECORATIVE ORBITS */
 
 .portfolio-art::before,
 .portfolio-art::after {
-  content: "";
-  position: absolute;
-  width: 180px;
-  height: 180px;
-  border: 1px solid rgba(255,255,255,0.18);
-  border-radius: 50%;
+  display: none;
+  content: none;
 }
 
-.portfolio-art::after {
-  width: 125px;
-  height: 125px;
-}
+/* HIDE OLD SYMBOL WHEN REAL IMAGES ARE USED */
 
 .project-symbol {
-  z-index: 1;
-  color: white;
-  font-size: 65px;
-  font-weight: 800;
-  letter-spacing: -5px;
+  display: none;
+}
+
+/* PROJECT BACKGROUNDS */
+
+.project-kawanee {
+  background: #e9f0ec;
+}
+
+.project-akuntriva {
+  background: #edf1f8;
+}
+
+.project-xlhome {
+  background: #e9f1fa;
+}
+
+.project-ruqyah {
+  background: #eaf2ed;
+}
+
+.project-ibucerdas {
+  background: #f4edf2;
 }
 
 .project-category {
   position: absolute;
   bottom: 16px;
   left: 18px;
-  color: #c8d3e2;
+  z-index: 2;
+  color: #ffffff;
   font-size: 9px;
   letter-spacing: 2px;
-}
-
-.project-kawanee {
-  background: linear-gradient(135deg, #172e30, #42655d);
-}
-
-.project-akuntriva {
-  background: linear-gradient(135deg, #13223f, #536f9a);
-}
-
-.project-xlhome {
-  background: linear-gradient(135deg, #073d7d, #2682ca);
-}
-
-.project-ruqyah {
-  background: linear-gradient(135deg, #16372f, #477b62);
-}
-
-.project-ibucerdas {
-  background: linear-gradient(135deg, #55394d, #a46f91);
+  padding: 5px 9px;
+  border-radius: 4px;
+  background: rgba(11, 23, 48, 0.72);
 }
 
 .portfolio-info {
@@ -935,6 +998,11 @@ button {
   border-color: #697c98;
 }
 
+.footer-brand .brand-logo {
+  height: 52px;
+  max-width: 240px;
+}
+
 .footer-brand .brand-name strong {
   color: white;
 }
@@ -1018,6 +1086,10 @@ button {
     gap: 25px;
   }
 
+  .hero-image {
+    max-width: 420px;
+  }
+
   .services-grid,
   .portfolio-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1037,6 +1109,11 @@ button {
 
   .header-inner {
     min-height: 70px;
+  }
+
+  .brand-logo {
+    height: 42px;
+    max-width: 190px;
   }
 
   .menu-toggle {
@@ -1081,6 +1158,7 @@ button {
     grid-template-columns: 1fr;
     padding-top: 75px;
     padding-bottom: 40px;
+    gap: 30px;
   }
 
   .hero h1 {
@@ -1092,36 +1170,25 @@ button {
   }
 
   .hero-visual {
-    min-height: 310px;
+    min-height: auto;
+    padding: 10px 0 25px;
   }
 
-  .hero-orbit {
-    width: 260px;
-    height: 260px;
+  .hero-image {
+    width: 100%;
+    max-width: 480px;
+    padding: 8px;
+    border-radius: 14px;
   }
 
-  .orbit-two {
-    width: 195px;
-    height: 195px;
+  .hero-image img {
+    max-height: 360px;
   }
 
+  .hero-orbit,
+  .visual-label,
   .hero-logo {
-    width: 150px;
-    height: 150px;
-  }
-
-  .hero-logo span {
-    font-size: 58px;
-  }
-
-  .label-top {
-    right: 5%;
-    top: 30px;
-  }
-
-  .label-bottom {
-    left: 5%;
-    bottom: 35px;
+    display: none;
   }
 
   .about-grid,
@@ -1137,6 +1204,15 @@ button {
 
   .service-card {
     padding: 28px 25px;
+  }
+
+  .portfolio-art {
+    height: 250px;
+    min-height: 250px;
+  }
+
+  .portfolio-art img {
+    object-fit: contain;
   }
 
   .portfolio-info p {
@@ -1184,6 +1260,11 @@ button {
     width: 90%;
   }
 
+  .brand-logo {
+    height: 38px;
+    max-width: 165px;
+  }
+
   .hero h1 {
     font-size: 36px;
   }
@@ -1191,6 +1272,16 @@ button {
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .hero-image img {
+    max-height: 300px;
+  }
+
+  .portfolio-art {
+    height: 220px;
+    min-height: 220px;
+    padding: 8px;
   }
 
   .process-grid {
