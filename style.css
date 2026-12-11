@@ -198,7 +198,6 @@ img {
   overflow: hidden;
   isolation: isolate;
   color: white;
-
   background-color: #071020;
 
   background-image:
@@ -220,8 +219,6 @@ img {
   background-position: center center;
   background-repeat: no-repeat;
 }
-
-/* Ambient lighting and cinematic atmosphere */
 
 .hero::before {
   content: "";
@@ -250,8 +247,6 @@ img {
 
   opacity: 0.95;
 }
-
-/* Metallic geometric frame */
 
 .hero::after {
   content: "";
@@ -1415,25 +1410,40 @@ img {
     max-width: 340px;
   }
 
+  /* PRICE LIST MOBILE READABILITY */
+
   .price-item {
-    padding: 17px;
-    gap: 12px;
+    padding: 20px 18px;
+    gap: 10px;
   }
 
   .price-item h4 {
-    font-size: 12px;
+    font-size: 15px;
+    line-height: 1.5;
   }
 
   .price-item p {
-    font-size: 10px;
+    font-size: 12px;
+    line-height: 1.7;
   }
 
   .price-item strong {
-    font-size: 11px;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .pricing-content > h3 {
+    font-size: 23px;
+    line-height: 1.4;
   }
 
   .pricing-terms {
     padding: 22px;
+  }
+
+  .pricing-terms li {
+    font-size: 13px;
+    line-height: 1.8;
   }
 
   .pricing-cta {
@@ -1514,329 +1524,10 @@ img {
     font-size: 10px;
   }
 
-  .price-item {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .price-item strong {
-    text-align: left;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .floating-whatsapp {
-    right: 16px;
-    bottom: 16px;
-  }
-}
-
-/* =========================================
-   HERO REFINEMENT - PREMIUM FUTURISTIC
-   AKSARABARRA LABS
-========================================= */
-
-/* Desktop refinement */
-
-.hero {
-  min-height: 700px;
-  background-position: center center;
-}
-
-.hero-content {
-  width: min(1160px, 90%);
-  margin: 0 auto;
-  gap: 48px;
-}
-
-.hero-text {
-  position: relative;
-  z-index: 3;
-}
-
-.hero h1 {
-  max-width: 620px;
-  font-size: clamp(40px, 4.8vw, 62px);
-  line-height: 1.1;
-  letter-spacing: -2.2px;
-}
-
-.hero-text > p {
-  color: #d0d9e8;
-  max-width: 540px;
-}
-
-.hero-visual {
-  min-height: 420px;
-  isolation: isolate;
-}
-
-.hero-visual::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  width: 90%;
-  height: 75%;
-  border-radius: 50%;
-  background: rgba(30, 126, 240, 0.23);
-  filter: blur(65px);
-  pointer-events: none;
-}
-
-.hero-image {
-  max-width: 470px;
-  padding: 10px;
-  border: 1px solid rgba(205, 225, 250, 0.48);
-  border-radius: 18px;
-  background: linear-gradient(
-    145deg,
-    rgba(255,255,255,0.17),
-    rgba(100,150,220,0.07)
-  );
-  box-shadow:
-    0 25px 70px rgba(0,0,0,0.42),
-    0 0 35px rgba(55,145,255,0.19),
-    inset 0 1px 0 rgba(255,255,255,0.24);
-  backdrop-filter: blur(12px);
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
-
-.hero-image:hover {
-  transform: translateY(-7px) scale(1.015);
-  box-shadow:
-    0 32px 80px rgba(0,0,0,0.48),
-    0 0 50px rgba(55,145,255,0.28);
-}
-
-.hero-image img {
-  width: 100%;
-  border-radius: 11px;
-}
-
-.hero-actions {
-  gap: 15px;
-}
-
-.hero-note {
-  display: flex;
-  align-items: center;
-  color: #c1ccdc;
-}
-
-/* Tablet refinement */
-
-@media (min-width: 761px) and (max-width: 950px) {
-  .hero {
-    min-height: 610px;
-    background-position: 59% center;
-  }
-
-  .hero-content {
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: 25px;
-    padding-top: 65px;
-    padding-bottom: 65px;
-  }
-
-  .hero h1 {
-    font-size: clamp(34px, 4.5vw, 44px);
-    letter-spacing: -1.5px;
-  }
-
-  .hero-text > p {
-    font-size: 13px;
-    line-height: 1.8;
-  }
-
-  .hero-visual {
-    min-height: 300px;
-  }
-
-  .hero-image {
-    max-width: 350px;
-    padding: 8px;
-    border-radius: 14px;
-  }
-
-  .hero::after {
-    width: 280px;
-    height: 280px;
-    right: 1%;
-  }
-
-  .hero-note {
-    font-size: 10px;
-  }
-}
-
-/* Mobile refinement */
-
-@media (max-width: 760px) {
-  .hero {
-    background-position: 65% center;
-  }
-
-  .hero-content {
-    width: 90%;
-    padding-top: 65px;
-    padding-bottom: 42px;
-    gap: 28px;
-  }
-
-  .hero h1 {
-    max-width: 560px;
-    font-size: clamp(35px, 8vw, 43px);
-    line-height: 1.12;
-    letter-spacing: -1.6px;
-    margin-bottom: 20px;
-  }
-
-  .hero-text > p {
-    font-size: 13px;
-    line-height: 1.85;
-  }
-
-  .hero-actions {
-    margin-top: 25px;
-    gap: 12px;
-  }
-
-  .hero-visual {
-    width: 100%;
-    padding: 12px 0 25px;
-  }
-
-  .hero-visual::before {
-    width: 85%;
-    height: 70%;
-    filter: blur(48px);
-  }
-
-  .hero-image {
-    max-width: 460px;
-    padding: 8px;
-    border-radius: 14px;
-  }
-
-  .hero-image img {
-    max-height: 340px;
-  }
-
-  .hero-note {
-    margin-top: 27px;
-    font-size: 10px;
-  }
-}
-
-/* Small mobile refinement */
-
-@media (max-width: 420px) {
-  .hero-content {
-    padding-top: 55px;
-    padding-bottom: 35px;
-  }
-
-  .hero h1 {
-    font-size: 36px;
-    letter-spacing: -1.3px;
-  }
-
-  .hero-text > p {
-    font-size: 12px;
-  }
-
-  .hero-image {
-    padding: 6px;
-    border-radius: 12px;
-  }
-
-  .hero-image img {
-    max-height: 290px;
-  }
-
-  .hero-actions .btn {
-    min-height: 46px;
-  }
-}
-
-/* Respect reduced motion preferences */
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-image {
-    transition: none;
-  }
-
-  .hero-image:hover {
-    transform: none;
-  }
-}
-
-/* =========================================
-   PRICE LIST TYPOGRAPHY REFINEMENT
-========================================= */
-
-/* Tablet and mobile */
-
-@media (max-width: 950px) {
-  .pricing-content > h3 {
-    font-size: 23px;
-  }
+  /* PRICE LIST - EXTRA SMALL MOBILE */
 
   .price-item {
-    padding: 19px 20px;
-    gap: 15px;
-  }
-
-  .price-item h4 {
-    font-size: 15px;
-    line-height: 1.5;
-  }
-
-  .price-item p {
-    font-size: 12px;
-    line-height: 1.65;
-  }
-
-  .price-item strong {
-    font-size: 14px;
-    line-height: 1.5;
-  }
-}
-
-/* Mobile */
-
-@media (max-width: 760px) {
-  .price-item {
-    padding: 18px 17px;
-  }
-
-  .price-item h4 {
-    font-size: 14px;
-  }
-
-  .price-item p {
-    font-size: 12px;
-  }
-
-  .price-item strong {
-    font-size: 13px;
-  }
-
-  .pricing-terms li {
-    font-size: 13px;
-    line-height: 1.8;
-  }
-}
-
-/* Small mobile */
-
-@media (max-width: 420px) {
-  .price-item {
-    padding: 17px 16px;
+    padding: 19px 16px;
     gap: 8px;
   }
 
@@ -1850,5 +1541,16 @@ img {
 
   .price-item strong {
     font-size: 13px;
+    text-align: left;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .floating-whatsapp {
+    right: 16px;
+    bottom: 16px;
   }
 }
