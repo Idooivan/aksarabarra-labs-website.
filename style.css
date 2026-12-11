@@ -789,7 +789,7 @@ img {
   font-style: italic;
 }
 
-/* PRICING */
+/* PRICING - DESKTOP READABILITY */
 
 .pricing-section {
   background: var(--background);
@@ -799,17 +799,17 @@ img {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 40px;
+  gap: 12px;
+  margin-bottom: 42px;
 }
 
 .pricing-tab {
-  padding: 12px 22px;
+  padding: 14px 25px;
   border: 1px solid #d8dfe8;
   border-radius: 8px;
   color: #526077;
   background: white;
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
   transition: var(--transition);
 }
@@ -832,12 +832,13 @@ img {
 
 .pricing-content > h3 {
   color: var(--navy);
-  font-size: 21px;
-  margin-bottom: 20px;
+  font-size: 27px;
+  line-height: 1.4;
+  margin-bottom: 24px;
 }
 
 .sub-pricing-heading {
-  margin-top: 40px;
+  margin-top: 45px;
 }
 
 .price-list {
@@ -851,8 +852,8 @@ img {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
-  padding: 20px 25px;
+  gap: 25px;
+  padding: 25px 32px;
   border-bottom: 1px solid #edf0f4;
 }
 
@@ -861,19 +862,22 @@ img {
 }
 
 .price-item h4 {
-  font-size: 14px;
+  font-size: 18px;
+  line-height: 1.5;
   color: var(--navy);
-  margin-bottom: 4px;
+  margin-bottom: 6px;
 }
 
 .price-item p {
-  font-size: 11px;
+  font-size: 15px;
+  line-height: 1.7;
   color: var(--muted);
 }
 
 .price-item strong {
   color: #344c6d;
-  font-size: 13px;
+  font-size: 17px;
+  line-height: 1.5;
   white-space: nowrap;
   text-align: right;
 }
@@ -882,29 +886,30 @@ img {
   background: white;
   border: 1px solid var(--border);
   border-radius: 12px;
-  padding: 28px 32px;
-  margin-top: 35px;
+  padding: 32px 38px;
+  margin-top: 38px;
 }
 
 .pricing-terms h3 {
-  font-size: 19px;
+  font-size: 23px;
   color: var(--navy);
-  margin-bottom: 15px;
+  margin-bottom: 18px;
 }
 
 .pricing-terms ul {
-  padding-left: 20px;
+  padding-left: 22px;
 }
 
 .pricing-terms li {
-  font-size: 12px;
+  font-size: 15px;
+  line-height: 1.8;
   color: var(--muted);
-  margin: 9px 0;
+  margin: 10px 0;
 }
 
 .pricing-cta {
-  margin-top: 30px;
-  padding: 38px;
+  margin-top: 32px;
+  padding: 45px;
   text-align: center;
   background: var(--navy);
   color: white;
@@ -912,14 +917,15 @@ img {
 }
 
 .pricing-cta h3 {
-  font-size: 24px;
-  margin-bottom: 8px;
+  font-size: 28px;
+  margin-bottom: 10px;
 }
 
 .pricing-cta p {
-  font-size: 13px;
+  font-size: 16px;
+  line-height: 1.7;
   color: #bdc9d9;
-  margin-bottom: 22px;
+  margin-bottom: 24px;
 }
 
 /* OUR PROCESS */
