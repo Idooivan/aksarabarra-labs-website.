@@ -99,8 +99,6 @@ img {
   flex-shrink: 0;
 }
 
-/* LOGO IMAGE */
-
 .brand-logo {
   display: block;
   width: auto;
@@ -301,8 +299,6 @@ img {
   place-items: center;
 }
 
-/* HERO PROMOTIONAL IMAGE */
-
 .hero-image {
   position: relative;
   z-index: 2;
@@ -328,8 +324,6 @@ img {
   object-fit: contain;
   border-radius: 12px;
 }
-
-/* LEGACY HERO DECORATION */
 
 .hero-orbit {
   position: absolute;
@@ -590,8 +584,6 @@ img {
   box-shadow: var(--shadow);
 }
 
-/* PORTFOLIO IMAGE CONTAINER */
-
 .portfolio-art {
   width: 100%;
   height: 230px;
@@ -605,8 +597,6 @@ img {
   background: #edf1f6;
 }
 
-/* ACTUAL PORTFOLIO SCREENSHOTS */
-
 .portfolio-art img {
   display: block;
   width: 100%;
@@ -617,21 +607,15 @@ img {
   border-radius: 6px;
 }
 
-/* REMOVE OLD DECORATIVE ORBITS */
-
 .portfolio-art::before,
 .portfolio-art::after {
   display: none;
   content: none;
 }
 
-/* HIDE OLD SYMBOL WHEN REAL IMAGES ARE USED */
-
 .project-symbol {
   display: none;
 }
-
-/* PROJECT BACKGROUNDS */
 
 .project-kawanee {
   background: #e9f0ec;
@@ -846,7 +830,7 @@ img {
   margin-bottom: 22px;
 }
 
-/* PROCESS */
+/* PROCESS - DESKTOP HEADING FIX */
 
 .process-section {
   background: white;
@@ -854,33 +838,45 @@ img {
 
 .process-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 20px;
+  align-items: stretch;
 }
 
 .process-card {
   position: relative;
-  padding: 27px 23px;
+  min-width: 0;
+  padding: 27px 16px;
   border: 1px solid var(--border);
   border-radius: 12px;
   background: #fafbfd;
+  overflow: visible;
 }
 
 .process-card > span {
+  display: block;
   color: #8ea1ba;
   font-size: 28px;
   font-weight: 800;
+  line-height: 1.2;
 }
 
 .process-card h3 {
   color: var(--navy);
-  font-size: 16px;
+  font-size: 15px;
+  line-height: 1.4;
+  letter-spacing: 0;
   margin: 13px 0 8px;
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: auto;
 }
 
 .process-card p {
   color: var(--muted);
   font-size: 12px;
+  line-height: 1.7;
+  overflow-wrap: break-word;
 }
 
 /* CONTACT */
@@ -1096,7 +1092,7 @@ img {
   }
 
   .process-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1221,6 +1217,14 @@ img {
 
   .process-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .process-card {
+    padding: 23px 18px;
+  }
+
+  .process-card h3 {
+    font-size: 15px;
   }
 
   .price-item {
