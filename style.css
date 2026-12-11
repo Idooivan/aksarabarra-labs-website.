@@ -1,7 +1,7 @@
 
 /* =========================================
    AKSARABARRA LABS
-   Main Stylesheet - Final Refinement
+   Main Stylesheet - Futuristic Refinement
 ========================================= */
 
 :root {
@@ -186,7 +186,9 @@ img {
   border-radius: 2px;
 }
 
-/* HERO */
+/* =========================================
+   HERO - FUTURISTIC TECHNOLOGY BACKGROUND
+========================================= */
 
 .hero {
   position: relative;
@@ -194,17 +196,123 @@ img {
   display: flex;
   align-items: center;
   overflow: hidden;
+  isolation: isolate;
   color: white;
+
   background:
-    radial-gradient(circle at 80% 40%, #233c60 0%, transparent 35%),
-    linear-gradient(125deg, #091426, #122644 70%, #1b3152);
+    radial-gradient(
+      circle at 78% 42%,
+      rgba(30, 91, 157, 0.48) 0%,
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at 15% 85%,
+      rgba(20, 66, 120, 0.28) 0%,
+      transparent 38%
+    ),
+    linear-gradient(
+      125deg,
+      #07152d 0%,
+      #102746 58%,
+      #15345b 100%
+    );
+}
+
+/* Digital grid, network nodes and light lines */
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(104, 190, 255, 0.75) 1.3px,
+      transparent 2px
+    ) 78% 25% / 24px 24px,
+
+    radial-gradient(
+      circle,
+      rgba(91, 166, 235, 0.45) 1px,
+      transparent 2px
+    ) 95% 70% / 19px 19px,
+
+    linear-gradient(
+      135deg,
+      transparent 46%,
+      rgba(75, 158, 235, 0.13) 46.2%,
+      transparent 46.8%
+    ),
+
+    linear-gradient(
+      45deg,
+      transparent 65%,
+      rgba(105, 185, 255, 0.10) 65.2%,
+      transparent 65.8%
+    ),
+
+    linear-gradient(
+      120deg,
+      transparent 70%,
+      rgba(118, 190, 255, 0.09) 70.2%,
+      transparent 70.7%
+    );
+
+  opacity: 0.85;
+
+  -webkit-mask-image: radial-gradient(
+    ellipse at 78% 45%,
+    black 0%,
+    rgba(0, 0, 0, 0.85) 38%,
+    transparent 75%
+  );
+
+  mask-image: radial-gradient(
+    ellipse at 78% 45%,
+    black 0%,
+    rgba(0, 0, 0, 0.85) 38%,
+    transparent 75%
+  );
+}
+
+/* Geometric 3D-inspired frame */
+
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 340px;
+  height: 340px;
+  right: 8%;
+  top: 50%;
+
+  border: 1px solid rgba(132, 196, 255, 0.28);
+  border-radius: 42px;
+
+  transform: translateY(-50%) rotate(45deg);
+
+  box-shadow:
+    0 0 0 25px rgba(83, 157, 229, 0.045),
+    0 0 0 55px rgba(83, 157, 229, 0.035),
+    inset 0 0 65px rgba(65, 151, 239, 0.12),
+    0 0 70px rgba(48, 133, 222, 0.15);
+
+  pointer-events: none;
+  opacity: 0.8;
 }
 
 .hero-content {
+  position: relative;
+  z-index: 2;
+
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
   gap: 60px;
+
   padding-top: 65px;
   padding-bottom: 65px;
 }
@@ -1183,6 +1291,18 @@ img {
 
   .hero {
     min-height: auto;
+  }
+
+  .hero::after {
+    width: 190px;
+    height: 190px;
+    right: -85px;
+    top: 38%;
+    opacity: 0.45;
+  }
+
+  .hero::before {
+    opacity: 0.55;
   }
 
   .hero-content {
