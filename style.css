@@ -1421,3 +1421,45 @@ img {
         font-size: 12px;
     }
 }
+/* AKSARABARRA LABS - LOGO SIZE REFINEMENT */
+
+/* HEADER LOGO */
+.site-header .brand-logo {
+    height: 60px;
+    max-width: 280px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* FOOTER LOGO */
+.site-footer .footer-brand .brand-logo {
+    height: 82px;
+    max-width: 360px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+    .site-header .brand-logo {
+        height: 48px;
+        max-width: 220px;
+    }
+
+    .site-footer .footer-brand .brand-logo {
+        height: 68px;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 420px) {
+    .site-header .brand-logo {
+        height: 44px;
+        max-width: 190px;
+    }
+
+    .site-footer .footer-brand .brand-logo {
+        height: 60px;
+        max-width: 260px;
+    }
+}
