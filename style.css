@@ -1463,3 +1463,28 @@ img {
         max-width: 260px;
     }
 }
+/* FOOTER LOGO - LARGER SIZE */
+
+.site-footer .footer-brand .brand-logo {
+    display: block;
+    height: 110px;
+    max-width: 440px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* TABLET */
+@media (max-width: 760px) {
+    .site-footer .footer-brand .brand-logo {
+        height: 85px;
+        max-width: 340px;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 420px) {
+    .site-footer .footer-brand .brand-logo {
+        height: 72px;
+        max-width: 290px;
+    }
+}
