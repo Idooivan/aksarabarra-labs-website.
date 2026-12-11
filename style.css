@@ -1376,3 +1376,48 @@ img {
         grid-template-columns: 1fr;
     }
 }
+/* OUR PROCESS - SIZE REFINEMENT */
+
+.process-grid {
+    gap: 26px;
+}
+
+.process-card {
+    padding: 34px 30px;
+    min-height: 210px;
+}
+
+.process-card > span {
+    font-size: 34px;
+    line-height: 1.2;
+}
+
+.process-card h3 {
+    font-size: 18px;
+    line-height: 1.45;
+    margin: 16px 0 10px;
+}
+
+.process-card p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media (max-width: 760px) {
+    .process-card {
+        padding: 23px 18px;
+        min-height: 0;
+    }
+
+    .process-card > span {
+        font-size: 28px;
+    }
+
+    .process-card h3 {
+        font-size: 15px;
+    }
+
+    .process-card p {
+        font-size: 12px;
+    }
+}
