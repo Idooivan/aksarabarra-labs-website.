@@ -1,7 +1,7 @@
 
 /* =========================================
    AKSARABARRA LABS
-   Main Stylesheet - Visual Assets Update
+   Main Stylesheet - Final Refinement
 ========================================= */
 
 :root {
@@ -102,8 +102,8 @@ img {
 .brand-logo {
   display: block;
   width: auto;
-  height: 48px;
-  max-width: 220px;
+  height: 60px;
+  max-width: 280px;
   object-fit: contain;
   object-position: left center;
 }
@@ -830,7 +830,7 @@ img {
   margin-bottom: 22px;
 }
 
-/* PROCESS - DESKTOP HEADING FIX */
+/* OUR PROCESS */
 
 .process-section {
   background: white;
@@ -838,15 +838,19 @@ img {
 
 .process-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  width: 100%;
   align-items: stretch;
 }
 
 .process-card {
   position: relative;
+  box-sizing: border-box;
+  width: 100%;
   min-width: 0;
-  padding: 27px 16px;
+  min-height: 230px;
+  padding: 36px 32px;
   border: 1px solid var(--border);
   border-radius: 12px;
   background: #fafbfd;
@@ -856,27 +860,32 @@ img {
 .process-card > span {
   display: block;
   color: #8ea1ba;
-  font-size: 28px;
+  font-size: 42px;
   font-weight: 800;
   line-height: 1.2;
+  margin-bottom: 8px;
 }
 
 .process-card h3 {
   color: var(--navy);
-  font-size: 15px;
-  line-height: 1.4;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.5;
   letter-spacing: 0;
-  margin: 13px 0 8px;
-  overflow-wrap: break-word;
+  margin: 16px 0 12px;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
   word-break: normal;
   hyphens: auto;
 }
 
 .process-card p {
   color: var(--muted);
-  font-size: 12px;
-  line-height: 1.7;
-  overflow-wrap: break-word;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 /* CONTACT */
@@ -995,8 +1004,11 @@ img {
 }
 
 .footer-brand .brand-logo {
-  height: 52px;
-  max-width: 240px;
+  display: block;
+  height: 110px;
+  max-width: 440px;
+  width: auto;
+  object-fit: contain;
 }
 
 .footer-brand .brand-name strong {
@@ -1093,6 +1105,29 @@ img {
 
   .process-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .process-card {
+    padding: 30px 24px;
+    min-height: 210px;
+  }
+
+  .process-card > span {
+    font-size: 38px;
+  }
+
+  .process-card h3 {
+    font-size: 20px;
+  }
+
+  .process-card p {
+    font-size: 16px;
+  }
+
+  .footer-brand .brand-logo {
+    height: 85px;
+    max-width: 340px;
   }
 }
 
@@ -1107,9 +1142,9 @@ img {
     min-height: 70px;
   }
 
-  .brand-logo {
-    height: 42px;
-    max-width: 190px;
+  .site-header .brand-logo {
+    height: 48px;
+    max-width: 220px;
   }
 
   .menu-toggle {
@@ -1216,15 +1251,33 @@ img {
   }
 
   .process-grid {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
   }
 
   .process-card {
     padding: 23px 18px;
+    min-height: 0;
+  }
+
+  .process-card > span {
+    font-size: 30px;
   }
 
   .process-card h3 {
-    font-size: 15px;
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 12px 0 9px;
+  }
+
+  .process-card p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .footer-brand .brand-logo {
+    height: 85px;
+    max-width: 340px;
   }
 
   .price-item {
@@ -1264,9 +1317,9 @@ img {
     width: 90%;
   }
 
-  .brand-logo {
-    height: 38px;
-    max-width: 165px;
+  .site-header .brand-logo {
+    height: 44px;
+    max-width: 190px;
   }
 
   .hero h1 {
@@ -1290,6 +1343,27 @@ img {
 
   .process-grid {
     grid-template-columns: 1fr;
+  }
+
+  .process-card {
+    padding: 24px 20px;
+  }
+
+  .process-card > span {
+    font-size: 32px;
+  }
+
+  .process-card h3 {
+    font-size: 18px;
+  }
+
+  .process-card p {
+    font-size: 15px;
+  }
+
+  .footer-brand .brand-logo {
+    height: 72px;
+    max-width: 290px;
   }
 
   .pricing-tabs {
@@ -1320,171 +1394,4 @@ img {
     right: 16px;
     bottom: 16px;
   }
-}
-/* FINAL FIX - OUR PROCESS CARDS */
-
-.process-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 22px;
-    width: 100%;
-}
-
-.process-card {
-    box-sizing: border-box;
-    width: 100%;
-    min-width: 0;
-    padding: 28px 24px;
-    overflow: visible;
-}
-
-.process-card h3 {
-    max-width: 100%;
-    font-size: 16px;
-    line-height: 1.5;
-    white-space: normal;
-    overflow-wrap: anywhere;
-    word-break: normal;
-    hyphens: auto;
-}
-
-.process-card p {
-    max-width: 100%;
-    line-height: 1.7;
-    overflow-wrap: anywhere;
-}
-
-/* TABLET AND MOBILE */
-
-@media (max-width: 760px) {
-    .process-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
-    }
-
-    .process-card {
-        padding: 23px 18px;
-    }
-
-    .process-card h3 {
-        font-size: 15px;
-    }
-}
-
-@media (max-width: 420px) {
-    .process-grid {
-        grid-template-columns: 1fr;
-    }
-}
-/* OUR PROCESS - SIZE REFINEMENT */
-
-.process-grid {
-    gap: 26px;
-}
-
-.process-card {
-    padding: 34px 30px;
-    min-height: 210px;
-}
-
-.process-card > span {
-    font-size: 34px;
-    line-height: 1.2;
-}
-
-.process-card h3 {
-    font-size: 18px;
-    line-height: 1.45;
-    margin: 16px 0 10px;
-}
-
-.process-card p {
-    font-size: 13px;
-    line-height: 1.8;
-}
-
-@media (max-width: 760px) {
-    .process-card {
-        padding: 23px 18px;
-        min-height: 0;
-    }
-
-    .process-card > span {
-        font-size: 28px;
-    }
-
-    .process-card h3 {
-        font-size: 15px;
-    }
-
-    .process-card p {
-        font-size: 12px;
-    }
-}
-/* AKSARABARRA LABS - LOGO SIZE REFINEMENT */
-
-/* HEADER LOGO */
-.site-header .brand-logo {
-    height: 60px;
-    max-width: 280px;
-    width: auto;
-    object-fit: contain;
-}
-
-/* FOOTER LOGO */
-.site-footer .footer-brand .brand-logo {
-    height: 82px;
-    max-width: 360px;
-    width: auto;
-    object-fit: contain;
-}
-
-/* MOBILE */
-@media (max-width: 760px) {
-    .site-header .brand-logo {
-        height: 48px;
-        max-width: 220px;
-    }
-
-    .site-footer .footer-brand .brand-logo {
-        height: 68px;
-        max-width: 300px;
-    }
-}
-
-@media (max-width: 420px) {
-    .site-header .brand-logo {
-        height: 44px;
-        max-width: 190px;
-    }
-
-    .site-footer .footer-brand .brand-logo {
-        height: 60px;
-        max-width: 260px;
-    }
-}
-/* FOOTER LOGO - LARGER SIZE */
-
-.site-footer .footer-brand .brand-logo {
-    display: block;
-    height: 110px;
-    max-width: 440px;
-    width: auto;
-    object-fit: contain;
-}
-
-/* TABLET */
-@media (max-width: 760px) {
-    .site-footer .footer-brand .brand-logo {
-        height: 85px;
-        max-width: 340px;
-    }
-}
-
-/* SMALL MOBILE */
-@media (max-width: 420px) {
-    .site-footer .footer-brand .brand-logo {
-        height: 72px;
-        max-width: 290px;
-    }
 }
