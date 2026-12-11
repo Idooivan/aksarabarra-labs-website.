@@ -1,7 +1,7 @@
 
 /* =========================================
    AKSARABARRA LABS
-   Main Stylesheet - Futuristic Refinement
+   Main Stylesheet - Luxury Futuristic Technology
 ========================================= */
 
 :root {
@@ -187,38 +187,41 @@ img {
 }
 
 /* =========================================
-   HERO - FUTURISTIC TECHNOLOGY BACKGROUND
+   HERO - LUXURY FUTURISTIC TECHNOLOGY
 ========================================= */
 
 .hero {
   position: relative;
-  min-height: 620px;
+  min-height: 680px;
   display: flex;
   align-items: center;
   overflow: hidden;
   isolation: isolate;
   color: white;
 
-  background:
-    radial-gradient(
-      circle at 78% 42%,
-      rgba(30, 91, 157, 0.48) 0%,
-      transparent 38%
-    ),
-    radial-gradient(
-      circle at 15% 85%,
-      rgba(20, 66, 120, 0.28) 0%,
-      transparent 38%
+  background-color: #071020;
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(5, 14, 31, 0.98) 0%,
+      rgba(7, 20, 42, 0.91) 35%,
+      rgba(7, 20, 42, 0.56) 65%,
+      rgba(7, 20, 42, 0.34) 100%
     ),
     linear-gradient(
-      125deg,
-      #07152d 0%,
-      #102746 58%,
-      #15345b 100%
-    );
+      0deg,
+      rgba(5, 13, 29, 0.45),
+      rgba(5, 13, 29, 0.08)
+    ),
+    url("assets/brand/hero-luxury-tech.webp");
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
 }
 
-/* Digital grid, network nodes and light lines */
+/* Ambient lighting and cinematic atmosphere */
 
 .hero::before {
   content: "";
@@ -229,79 +232,50 @@ img {
 
   background:
     radial-gradient(
-      circle,
-      rgba(104, 190, 255, 0.75) 1.3px,
-      transparent 2px
-    ) 78% 25% / 24px 24px,
-
+      ellipse at 76% 48%,
+      rgba(37, 133, 239, 0.24) 0%,
+      transparent 43%
+    ),
     radial-gradient(
-      circle,
-      rgba(91, 166, 235, 0.45) 1px,
-      transparent 2px
-    ) 95% 70% / 19px 19px,
-
-    linear-gradient(
-      135deg,
-      transparent 46%,
-      rgba(75, 158, 235, 0.13) 46.2%,
-      transparent 46.8%
+      ellipse at 88% 15%,
+      rgba(177, 205, 240, 0.13) 0%,
+      transparent 32%
     ),
-
     linear-gradient(
-      45deg,
-      transparent 65%,
-      rgba(105, 185, 255, 0.10) 65.2%,
-      transparent 65.8%
-    ),
-
-    linear-gradient(
-      120deg,
-      transparent 70%,
-      rgba(118, 190, 255, 0.09) 70.2%,
-      transparent 70.7%
+      115deg,
+      transparent 45%,
+      rgba(112, 178, 255, 0.08) 50%,
+      transparent 57%
     );
 
-  opacity: 0.85;
-
-  -webkit-mask-image: radial-gradient(
-    ellipse at 78% 45%,
-    black 0%,
-    rgba(0, 0, 0, 0.85) 38%,
-    transparent 75%
-  );
-
-  mask-image: radial-gradient(
-    ellipse at 78% 45%,
-    black 0%,
-    rgba(0, 0, 0, 0.85) 38%,
-    transparent 75%
-  );
+  opacity: 0.95;
 }
 
-/* Geometric 3D-inspired frame */
+/* Metallic geometric frame */
 
 .hero::after {
   content: "";
   position: absolute;
   z-index: 0;
-  width: 340px;
-  height: 340px;
-  right: 8%;
+  width: 420px;
+  height: 420px;
+  right: 7%;
   top: 50%;
 
-  border: 1px solid rgba(132, 196, 255, 0.28);
-  border-radius: 42px;
+  border: 1px solid rgba(190, 213, 245, 0.30);
+  border-radius: 48px;
 
   transform: translateY(-50%) rotate(45deg);
 
   box-shadow:
-    0 0 0 25px rgba(83, 157, 229, 0.045),
-    0 0 0 55px rgba(83, 157, 229, 0.035),
-    inset 0 0 65px rgba(65, 151, 239, 0.12),
-    0 0 70px rgba(48, 133, 222, 0.15);
+    0 0 0 22px rgba(125, 174, 235, 0.055),
+    0 0 0 48px rgba(125, 174, 235, 0.035),
+    0 0 0 78px rgba(125, 174, 235, 0.025),
+    inset 0 0 85px rgba(67, 145, 235, 0.16),
+    0 0 90px rgba(48, 133, 222, 0.20);
 
   pointer-events: none;
-  opacity: 0.8;
+  opacity: 0.75;
 }
 
 .hero-content {
@@ -313,8 +287,8 @@ img {
   align-items: center;
   gap: 60px;
 
-  padding-top: 65px;
-  padding-bottom: 65px;
+  padding-top: 75px;
+  padding-bottom: 75px;
 }
 
 .hero-text {
@@ -326,11 +300,21 @@ img {
   line-height: 1.12;
   letter-spacing: -2px;
   margin-bottom: 24px;
+  text-shadow: 0 4px 25px rgba(0, 0, 0, 0.30);
 }
 
 .hero h1 span {
   display: block;
-  color: var(--silver);
+  color: #c9d8ed;
+  background: linear-gradient(
+    100deg,
+    #ffffff 0%,
+    #c4d5eb 48%,
+    #83b7f4 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .hero-text > p {
@@ -360,25 +344,29 @@ img {
 }
 
 .btn-primary {
-  color: var(--navy);
-  background: var(--silver-light);
-  border: 1px solid var(--silver-light);
+  color: #0b1730;
+  background: linear-gradient(135deg, #f2f6fc, #aebfd5);
+  border: 1px solid #dce7f5;
+  box-shadow: 0 8px 25px rgba(112, 165, 230, 0.18);
 }
 
 .btn-primary:hover {
   background: white;
   transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(112, 165, 230, 0.30);
 }
 
 .btn-outline {
   color: white;
-  border: 1px solid #8797ad;
-  background: transparent;
+  border: 1px solid rgba(191, 211, 239, 0.65);
+  background: rgba(255, 255, 255, 0.035);
+  backdrop-filter: blur(8px);
 }
 
 .btn-outline:hover {
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.12);
   transform: translateY(-3px);
+  border-color: #d5e5fa;
 }
 
 .hero-note {
@@ -395,6 +383,7 @@ img {
   margin-right: 9px;
   background: #61c59a;
   border-radius: 50%;
+  box-shadow: 0 0 12px rgba(97, 197, 154, 0.65);
 }
 
 /* HERO VISUAL */
@@ -1198,12 +1187,23 @@ img {
     font-size: 11px;
   }
 
+  .hero {
+    min-height: 620px;
+    background-position: 58% center;
+  }
+
   .hero-content {
     gap: 25px;
   }
 
   .hero-image {
     max-width: 420px;
+  }
+
+  .hero::after {
+    width: 330px;
+    height: 330px;
+    right: 2%;
   }
 
   .services-grid,
@@ -1291,6 +1291,21 @@ img {
 
   .hero {
     min-height: auto;
+    background-position: 62% center;
+
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(5, 14, 31, 0.96) 0%,
+        rgba(7, 20, 42, 0.86) 58%,
+        rgba(7, 20, 42, 0.58) 100%
+      ),
+      linear-gradient(
+        0deg,
+        rgba(5, 13, 29, 0.38),
+        rgba(5, 13, 29, 0.12)
+      ),
+      url("assets/brand/hero-luxury-tech.webp");
   }
 
   .hero::after {
@@ -1298,11 +1313,11 @@ img {
     height: 190px;
     right: -85px;
     top: 38%;
-    opacity: 0.45;
+    opacity: 0.38;
   }
 
   .hero::before {
-    opacity: 0.55;
+    opacity: 0.65;
   }
 
   .hero-content {
@@ -1440,6 +1455,10 @@ img {
   .site-header .brand-logo {
     height: 44px;
     max-width: 190px;
+  }
+
+  .hero {
+    background-position: 65% center;
   }
 
   .hero h1 {
